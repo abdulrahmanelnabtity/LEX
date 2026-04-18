@@ -19,16 +19,8 @@ namespace LEX.Service.Authentication
                 Credentials = new NetworkCredential("email@example.com", "password"),
                 EnableSsl = true
             };
-
-            var message = new MailMessage
-            {
-                From = new MailAddress("YOUR_EMAIL@gmail.com", "LEX Support"),
-                Subject = subject,
-                Body = body,
-                IsBodyHtml = true,
-            };
-
-            message.To.Add(to);
+            
+            var message = new MailMessage("YOUR_EMAIL@gmail.com", to, subject, body);
 
             await smtp.SendMailAsync(message);
         }
