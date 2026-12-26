@@ -106,4 +106,4 @@ The app refuses to start without `Jwt:Key`, and skips admin seeding (with a cons
 ## 👤 Author
 
 **NEXORA** — Full Stack Developer (.NET | React)
-[LinkedIn](https://github.com/abdulrahmanelnabtity) · [GitHub](https://github.com/abdulrahmanelnabtity)
+[GitHub](https://github.com/abdulrahmanelnabtity)
